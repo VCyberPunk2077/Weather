@@ -34,7 +34,7 @@ Android-приложение для просмотра текущей погод
 
 ## Архитектура
 
-Проект построен по принципам Clean Architecture и разделён на несколько слоёв:
+Проект построен по принципам Clean Architecture и разделён на слои
 
 ## Инструкции
 В файл local.properies укажите ваш API ключ от [weatherapi.com](https://www.weatherapi.com/) в формате
